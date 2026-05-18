@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>Sign in</title>
+<link rel="stylesheet" href="css/base.css"/>
+<link rel="stylesheet" href="css/login.css"/>
+</head>
+<body>
+<main class="center">
+  <div class="login-wrap">
+    <div class="glass login-card">
+      <div class="brand-logo">S</div>
+      <h1 id="title">Welcome back</h1>
+      <p class="sub muted" id="sub">Sign in to continue</p>
+      <form id="form" class="stack">
+        <div id="name-field" class="hidden">
+          <label>Name</label>
+          <input id="name" type="text" placeholder="Your name" autocomplete="name"/>
+        </div>
+        <div>
+          <label>Email</label>
+          <input id="email" type="email" required autocomplete="email" placeholder="you@example.com"/>
+        </div>
+        <div>
+          <label>Password</label>
+          <input id="password" type="password" required minlength="6" autocomplete="current-password" placeholder="••••••••"/>
+        </div>
+        <div class="err" id="err"></div>
+        <button class="btn block" id="submit-btn" type="submit">Sign in</button>
+      </form>
+      <div class="divider">or</div>
+      <button class="google-btn" id="google-btn">
+        <svg viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.6 29.3 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3 0 5.7 1.1 7.8 3l5.7-5.7C33.9 6.1 29.2 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.2-.1-2.3-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.1l6.6 4.8C14.7 15.1 19 12 24 12c3 0 5.7 1.1 7.8 3l5.7-5.7C33.9 6.1 29.2 4 24 4 16.3 4 9.7 8.3 6.3 14.1z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.5 26.7 36 24 36c-5.3 0-9.7-3.4-11.3-8L6.1 33C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.3-2.3 4.2-4.1 5.6l6.2 5.2C41.1 36 44 30.5 44 24c0-1.2-.1-2.3-.4-3.5z"/></svg>
+        Continue with Google
+      </button>
+      <div class="switch-link" id="switch-text"></div>
+    </div>
+  </div>
+</main>
+<script type="module" src="js/login.js"></script>
+</body>
+</html>

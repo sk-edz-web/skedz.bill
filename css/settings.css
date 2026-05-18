@@ -1,0 +1,85 @@
+.settings-tabs {
+  display: flex;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.profile-card {
+  padding: 20px;
+  display: grid;
+  gap: 14px;
+  max-width: 560px;
+}
+
+.pfp-big {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #4a8dff, #1f6bff);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  font-weight: 800;
+  margin: 0 auto;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.pfp-big img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.chart-wrap {
+  padding: 16px;
+  margin-top: 14px;
+}
+
+canvas {
+  max-width: 100%;
+}
+
+.range-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 10px;
+  margin-top: 14px;
+  align-items: end;
+}
+
+@media(max-width:540px) {
+  .range-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.stat {
+  padding: 14px 18px;
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stat .lbl {
+  font-size: 13px;
+  font-weight: 500;
+  color: #555;
+}
+
+.stat .val {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111;
+}

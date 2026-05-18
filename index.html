@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>Owner — Home</title>
+<link rel="stylesheet" href="css/base.css"/>
+<link rel="stylesheet" href="css/index.css"/>
+</head>
+<body>
+<header class="topbar glass">
+  <div class="brand" id="brand">Shop</div>
+  <div style="margin-left: auto;">
+    <button class="btn icon secondary" id="backups-btn" title="View Backups">📂</button>
+    <button class="btn icon secondary" id="settings-btn">⚙️</button>
+  </div>
+</header>
+
+<div class="container">
+  <div class="tabs">
+    <button class="tab active" data-tab="add">Add Item</button>
+    <button class="tab" data-tab="analyze">Items</button>
+    <button class="tab" data-tab="workers">Workers</button>
+  </div>
+
+  <section id="sec-add" class="section">
+    <div class="glass" style="padding:18px">
+      <input type="file" id="image-input" accept="image/*" class="hidden"/>
+      <div class="upload-zone" id="upload-zone">
+        <div id="upload-text">📷 Tap to choose image</div>
+      </div>
+      <form id="add-form" class="add-form" style="margin-top:14px">
+        <div><label>Name</label><input id="p-name" required/></div>
+        <div><label>Price ₹</label><input id="p-price" type="number" step="0.01" required/></div>
+        <button class="btn full" type="submit">Save Item</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="sec-analyze" class="section hidden">
+    <div id="products-grid" class="cards"></div>
+  </section>
+
+  <section id="sec-workers" class="section hidden">
+    <div class="stat-row">
+      <div class="stat glass"><div class="lbl">Workers</div><div class="val" id="stat-workers">0</div></div>
+      <div class="stat glass"><div class="lbl">Total Orders</div><div class="val" id="stat-orders">0</div></div>
+      <div class="stat glass"><div class="lbl">Total Revenue</div><div class="val" id="stat-rev">₹0</div></div>
+    </div>
+    <div style="margin: 14px 0; text-align: right;">
+      <button class="btn danger" id="reset-index-data">🔄 Reset Order Data</button>
+    </div>
+    <p class="muted" id="code-show" style="margin:14px 0"></p>
+    <div id="workers-list" class="workers-list"></div>
+  </section>
+</div>
+
+<script type="module" src="js/index.js"></script>
+</body>
+</html>

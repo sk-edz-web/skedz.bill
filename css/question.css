@@ -1,0 +1,13 @@
+.q-wrap{width:100%;max-width:520px}
+.q-card{padding:28px}
+.q-card h1{font-size:24px;margin-bottom:6px}
+.q-card .sub{color:#536b8e;margin-bottom:18px}
+.role-pick{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+.role-pick button{
+  padding:18px;border-radius:16px;border:2px solid rgba(255,255,255,.6);
+  background:rgba(255,255,255,.55);cursor:pointer;font-weight:700;
+  display:flex;flex-direction:column;gap:6px;align-items:center;transition:.2s;
+}
+.role-pick button .ico{font-size:28px}
+.role-pick button.active{border-color:#1f6bff;background:rgba(31,107,255,.12);color:#1f6bff}
+.field-grid{display:grid;gap:10px}

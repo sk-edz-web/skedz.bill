@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>Cart</title>
+<link rel="stylesheet" href="/css/base.css"/>
+<link rel="stylesheet" href="/css/cart.css"/>
+</head>
+<body>
+<header class="topbar glass">
+  <button class="btn ghost" id="back">← Back</button>
+  <div class="brand">Order</div>
+  <span></span>
+</header>
+
+<div class="container">
+  <div class="cart-wrap">
+    <div>
+      <div class="glass cart-list" id="cart-list"></div>
+
+      <h3 style="margin:18px 0 8px">Add custom price</h3>
+      <form class="glass add-extra" id="add-extra-form">
+        <div><label>Item name</label><input id="ex-name" required/></div>
+        <div><label>Price ₹</label><input id="ex-price" type="number" step="0.01" required/></div>
+        <div><label>Qty</label><input id="ex-qty" type="number" min="1" value="1"/></div>
+        <div style="grid-column:1/-1;display:flex;gap:10px">
+          <select id="add-mode" style="flex:1">
+            <option value="done">Add to this order only</option>
+            <option value="main">Add to main items (if matching)</option>
+          </select>
+          <button class="btn" type="submit">+ Add</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="glass summary">
+      <h3>Summary</h3>
+      <div class="tot"><span>Total</span><span id="total">₹0</span></div>
+      <button class="btn block" id="place">Place order</button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="/js/cart.js"></script>
+</body>
+</html>

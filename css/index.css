@@ -1,0 +1,22 @@
+.owner-tabs{display:flex;gap:8px;margin:14px 0}
+.section{margin-top:16px}
+.upload-zone{
+  border:2px dashed rgba(31,107,255,.4);border-radius:16px;
+  padding:24px;text-align:center;cursor:pointer;background:rgba(255,255,255,.4);
+  transition:.2s;
+}
+.upload-zone:hover{background:rgba(255,255,255,.7)}
+.upload-zone img{max-width:160px;border-radius:12px;margin:0 auto;display:block}
+.add-form{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.add-form .full{grid-column:1/-1}
+.product-card{position:relative;cursor:default}
+.product-card .actions{position:absolute;top:8px;right:8px;display:flex;gap:6px;opacity:0;transition:.2s}
+.product-card:hover .actions{opacity:1}
+.workers-list{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.worker-item{padding:14px;border-radius:16px;display:flex;align-items:center;gap:10px}
+.worker-item .pfp{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#4a8dff,#1f6bff);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.stat{padding:16px;border-radius:16px}
+.stat .lbl{color:#536b8e;font-size:13px;font-weight:600}
+.stat .val{font-size:24px;font-weight:800;color:#1f6bff;margin-top:4px}
+@media (max-width:640px){.add-form{grid-template-columns:1fr}}

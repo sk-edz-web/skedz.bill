@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>Tell us about you</title>
+<link rel="stylesheet" href="/css/base.css"/>
+<link rel="stylesheet" href="/css/question.css"/>
+</head>
+<body>
+<main class="center">
+  <div class="q-wrap">
+    <div class="glass q-card">
+      <h1>Tell us about you</h1>
+      <p class="sub muted">A few quick details to get set up</p>
+
+      <div class="role-pick">
+        <button data-role="owner"><span class="ico">🏪</span>Owner</button>
+        <button data-role="worker"><span class="ico">👷</span>Worker</button>
+      </div>
+
+      <div class="stack">
+        <div>
+          <label>Your name</label>
+          <input id="name" type="text" placeholder="Full name"/>
+        </div>
+
+        <div id="owner-fields" class="hidden stack">
+          <div><label>Shop name</label><input id="shop" placeholder="My Shop"/></div>
+          <div><label>Mobile number</label><input id="mobile" type="tel" placeholder="9876543210"/></div>
+          <div><label>FSSAI code (optional)</label><input id="fssai" placeholder="FSSAI"/></div>
+          <div><label>UPI ID</label><input id="upi" placeholder="name@upi"/></div>
+        </div>
+
+        <div id="worker-fields" class="hidden">
+          <label>Owner's 10-digit code</label>
+          <input id="wcode" inputmode="numeric" maxlength="10" placeholder="1234567890"/>
+        </div>
+
+        <button class="btn block" id="save">Continue</button>
+      </div>
+    </div>
+  </div>
+</main>
+<script type="module" src="/js/question.js"></script>
+</body>
+</html>
