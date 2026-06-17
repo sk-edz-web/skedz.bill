@@ -12,13 +12,13 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyBinEDXDgw3wMsx4Fcq1HmrLahxC1An_8Y",
-  authDomain: "skedz-b9e48.firebaseapp.com",
-  projectId: "skedz-b9e48",
-  storageBucket: "skedz-b9e48.firebasestorage.app",
-  messagingSenderId: "924978671204",
-  appId: "1:924978671204:web:19351d832ac14363443971",
-  measurementId: "G-LX6N9CW8EW"
+  apiKey: "AIzaSyAhScqRViJMBouB_gN7E_thvNCsU0v4Yc8",
+  authDomain: "skedz-496712.firebaseapp.com",
+  projectId: "skedz-496712",
+  storageBucket: "skedz-496712.firebasestorage.app",
+  messagingSenderId: "697426663825",
+  appId: "1:697426663825:web:28a7abe7775d6618206230",
+  measurementId: "G-CD4LVZLH2F"
 };
 
 // Cloudinary
